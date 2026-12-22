@@ -6,6 +6,9 @@
 
 [**Download the game · v1.0 · 49 MiB**](https://github.com/saidulislam/the-rose-of-alhamra/releases/download/v1.0/The-Rose-of-Alhamra-1.0-TrimUI.zip)  ·  [**Watch or download the trailer · 1:36**](https://github.com/saidulislam/the-rose-of-alhamra/releases/download/v1.0/The-Rose-of-Alhamra-1.0-Launch-Trailer-Share.mp4)  ·  [Install and play](docs/INSTALL.md)  ·  [Soundtrack](audio/README.md)
 
+> **Project disclaimer**  
+> The Rose of Alhamra is an independent, noncommercial passion project created for fun, learning and exploration of AI-assisted game development. It is freely shared for educational purposes. This project is unaffiliated with and unendorsed by any existing game franchise or publisher. All third-party intellectual property belongs to its respective owners.
+
 Zayd returns to an empty palace. Someone has spilled tea across the tiles. The wet footprints lead away from the kitchens. A piece of blue silk, twisted twice, tells him what he most needs to know. **Layla is alive.**
 
 Zahir has taken the princess. At the ninth bell, the lower city will flood. Layla is leaving signs from inside the tower. Follow them across seven districts, learn what each captain fears and decide who will stand with you when the water comes.
