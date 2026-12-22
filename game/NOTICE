@@ -1,0 +1,8 @@
+The Rose of Alhamra • Silk and Steel
+Third-party asset attribution
+
+The game's face mesh connectivity is adapted from the MediaPipe canonical face model by the MediaPipe Authors, distributed under the Apache License, Version 2.0. A copy is provided in LICENSE in this directory.
+
+https://github.com/google-ai-edge/mediapipe/blob/master/mediapipe/modules/face_geometry/data/canonical_face_model.obj
+
+Changes include cast-specific landmark fitting and texture coordinates, a posterior skull, separate lip interior triangles, expression weights and conversion to a runtime table. The face landmark estimator is used offline and is not distributed with the game.

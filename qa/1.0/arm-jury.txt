@@ -1,0 +1,61 @@
+PASS second-cut reach, damage, recovery, six field boundaries and airborne undertow
+PASS three river outcomes at the tower and two separate rescue taps
+choice 0 105 hp left 1 focus gained
+choice 1 64 hp left 7 focus gained
+choice 2 105 hp left 21 focus gained
+choice 3 56 hp left 7 focus gained
+Backhand wind 41, type 1, echo 0
+Pillar then wall 2 casts
+Undertow 2 casts
+Crosscurrent 2 casts
+Long thrust wind 47, type 2, echo 0
+Echo counter wind 35, type 0, echo 2
+Closing ring 3 casts
+PASS paid ferry landing and focus
+Vow 0 state 4 HP 125 time 291 marks 7 phase 1
+Vow 1 state 4 HP 125 time 347 marks 7 phase 1
+Vow 2 state 4 HP 125 time 885 marks 7 phase 1
+Vow 3 state 4 HP 125 time 348 marks 7 phase 1
+Vow 4 state 4 HP 125 time 309 marks 7 phase 1
+Vow 5 state 4 HP 125 time 367 marks 7 phase 1
+Vow 6 state 4 HP 125 time 574 marks 7 phase 1
+Watch 0 leg 0 state 4 life 125 vials 1 ticks 388
+Watch 0 leg 1 state 4 life 125 vials 1 ticks 679
+Watch 0 leg 2 state 4 life 125 vials 1 ticks 986
+Watch 1 leg 0 state 4 life 125 vials 1 ticks 372
+Watch 1 leg 1 state 4 life 125 vials 1 ticks 723
+Watch 1 leg 2 state 4 life 125 vials 1 ticks 1089
+Watch 2 leg 0 state 4 life 125 vials 1 ticks 370
+Watch 2 leg 1 state 4 life 125 vials 1 ticks 679
+Watch 2 leg 2 state 4 life 125 vials 1 ticks 1252
+Watch 3 leg 0 state 4 life 125 vials 1 ticks 347
+Watch 3 leg 1 state 4 life 125 vials 1 ticks 683
+Watch 3 leg 2 state 4 life 125 vials 1 ticks 1031
+Watch 4 leg 0 state 4 life 125 vials 1 ticks 320
+Watch 4 leg 1 state 4 life 125 vials 1 ticks 610
+Watch 4 leg 2 state 4 life 125 vials 1 ticks 907
+Watch 5 leg 0 state 4 life 125 vials 1 ticks 416
+Watch 5 leg 1 state 4 life 125 vials 1 ticks 990
+Watch 5 leg 2 state 4 life 125 vials 1 ticks 1274
+Watch 6 leg 0 state 4 life 125 vials 1 ticks 575
+Watch 6 leg 1 state 4 life 125 vials 1 ticks 983
+Watch 6 leg 2 state 4 life 125 vials 1 ticks 1275
+Night Watch routes won 7 of 7
+PASS Watch routes, carry, forge, recovery, loss, isolation and best times
+PASS two and three seals, six tower paths, ward break, rescue and ending after reload
+PASS signal, guard hold, timeout, riposte/dash exits, tower routes, retry, checkpoint and preview isolation
+Dispatch seed 0 state 4 hp 102 drop 581 secured 659
+Dispatch seed 1 state 4 hp 125 drop 571 secured 608
+Dispatch seed 2 state 4 hp 102 drop 749 secured 863
+Dispatch seed 3 state 4 hp 102 drop 581 secured 656
+Dispatch seed 4 state 4 hp 125 drop 571 secured 639
+Dispatch seed 5 state 4 hp 102 drop 749 secured 857
+Dispatch seed 6 state 4 hp 125 drop 661 secured 718
+Dispatch seed 7 state 4 hp 125 drop 661 secured 718
+Dispatch seed 8 state 4 hp 125 drop 455 secured 490
+Dispatch seed 9 state 4 hp 125 drop 661 secured 718
+Dispatch seed 10 state 4 hp 125 drop 661 secured 718
+Dispatch seed 11 state 4 hp 125 drop 455 secured 490
+PASS Bashir sidestep, missed lane, short charge, timeout, aerial contact, retry and saved orders
+PASS forge contracts, miss fallback, precise cost, cancellation, both tiers, reload, practice and winch
+PASS choices, phases, analog, independent effects, trial victory, retry, best time, next, campaign isolation, backup recovery

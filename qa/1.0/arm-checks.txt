@@ -1,0 +1,48 @@
+shoulders 100 accepted
+pause, RT, last-beat mirror, frozen aim, heavy buffer OK
+wave jump safe only on 7..34, shield does not substitute.
+guard 1..5 plus two release ticks, late or reversed guard fails
+Zahir sealed through final escort
+route 1 & 2 delayed flank, 3 immediate
+PASS 9 legacy checkpoints, recovery after truncated primary
+Victory 3 of 7, life 125, saved chapter 3
+PASS route 1 crossing, reload, two lessons, one paycheck, no-magic win, sluice, preview isolation
+Victory 3 of 7, life 125, saved chapter 3
+PASS route 2 crossing, reload, two lessons, one paycheck, no-magic win, sluice, preview isolation
+Victory 3 of 7, life 125, saved chapter 3
+PASS route 3 crossing, reload, two lessons, one paycheck, no-magic win, sluice, preview isolation
+PASS pause clocks, assist, deliberate exit
+PASS Ash Gate path 1, save, reload, clear with no silver, spells or medicine
+PASS Ash Gate path 2, save, reload, clear with no silver, spells or medicine
+PASS Jade Cascade path 1, save, reload, clear with no silver, spells or medicine
+PASS Jade Cascade path 2, save, reload, clear with no silver, spells or medicine
+PASS The Drowned Bell path 1, save, reload, clear with no silver, spells or medicine
+PASS The Drowned Bell path 2, save, reload, clear with no silver, spells or medicine
+PASS Sunless Keep path 1, save, reload, clear with no silver, spells or medicine
+PASS Sunless Keep path 2, save, reload, clear with no silver, spells or medicine
+PASS Tower of Alhamra path 1, save, reload, clear with no silver, spells or medicine
+Victory 1 of 7, life 125, saved chapter 1
+Victory 2 of 7, life 125, saved chapter 2
+Victory 3 of 7, life 125, saved chapter 3
+Victory 4 of 7, life 125, saved chapter 4
+Victory 5 of 7, life 125, saved chapter 5
+Victory 6 of 7, life 125, saved chapter 6
+Victory 7 of 7, life 125, saved chapter 7
+PASS ROSE1 migration and 7 isolated title visits
+PASS seven sequential finishers, 1044 ticks, B exit, unchanged campaign
+fixed Harith 22/30
+fixed Zahra 0/30
+fixed Nadir 3/30
+fixed Safiya 1/30
+fixed Bashir 2/30
+fixed Khalid 0/30
+fixed Zahir 0/30
+Total fixed (A/9 X/30) wins 28/210
+adaptive Harith 12/12
+adaptive Zahra 12/12
+adaptive Nadir 12/12
+adaptive Safiya 12/12
+adaptive Bashir 12/12
+adaptive Khalid 12/12
+adaptive Zahir 12/12
+Total adaptive (no purchases or medicine) wins 84/84

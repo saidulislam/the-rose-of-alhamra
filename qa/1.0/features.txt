@@ -1,0 +1,10 @@
+PASS retry clears earned bonus, no silver on failed objective in 7 districts
+PASS seven letters require the vow mark or the campaign clear
+Captain 1. Repeat responses 0.0170 0.0130 0.0479
+Captain 2. Repeat responses -0.0329 0.0000 0.0519
+Captain 3. Repeat responses -0.0090 -0.0090 0.0399
+Captain 4. Repeat responses 0.0319 0.0090 0.0549
+Captain 5. Repeat responses 0.0100 0.0240 0.0379
+Captain 6. Repeat responses -0.0260 0.0100 0.0529
+Captain 7. Repeat responses 0.0220 0.0170 0.0459
+PASS distinct counterplay, 21 responses, campaign unchanged

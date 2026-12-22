@@ -1,0 +1,34 @@
+Mali-G57 / OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 / 1280x720
+pad none
+audio 2 ok
+PASS forge, economy, save round trip, medicine, death, retry, Mirror, Rift, wave, pillar and Storm
+PASS gallery 7/7, crossed blades within 8 mm, four dodges 2.55 m
+Victory 1 of 7, life 125, saved chapter 1
+Victory 2 of 7, life 125, saved chapter 2
+Victory 3 of 7, life 125, saved chapter 3
+Victory 4 of 7, life 125, saved chapter 4
+Victory 5 of 7, life 125, saved chapter 5
+Victory 6 of 7, life 125, saved chapter 6
+Victory 7 of 7, life 125, saved chapter 7
+rescue checkpoint 8, 7 victories, 0 retries, 14 mirrors, 3 rifts
+Selected frames 0, chapter 8, end state 11
+Glove LOD 0 hand 0: min braid clearance 0.523 mm, largest pad gap 0.696 mm, finger gap 1.023 mm, thumb gap 0.508 mm
+Glove LOD 0 hand 1: min braid clearance 0.523 mm, largest pad gap 0.696 mm, finger gap 1.023 mm, thumb gap 0.483 mm
+Glove LOD 1 hand 0: min braid clearance 0.223 mm, largest pad gap 0.232 mm, finger gap 0.262 mm, thumb gap 0.631 mm
+Glove LOD 1 hand 1: min braid clearance 0.232 mm, largest pad gap 0.260 mm, finger gap 0.262 mm, thumb gap 1.161 mm
+Glove LOD 2 hand 0: min braid clearance 0.220 mm, largest pad gap 0.222 mm, finger gap 0.069 mm, thumb gap 0.622 mm
+Glove LOD 2 hand 1: min braid clearance 0.222 mm, largest pad gap 0.231 mm, finger gap 0.069 mm, thumb gap 1.147 mm
+Glove fit: 6540 projected edges, 0 failures
+Grip station round trip: 120 bounds, 0 failures
+Pressure sweep (0 to 100 percent): 0 failures
+Garment vertex checks 0 inside thigh 0 depth 0.000 mm
+Pommel 0 hand 0 guard 0 fists 0
+Sword pairs 0 intersections 0 worst 0.000 mm, lock poses 0 largest gap 0.000 mm
+Blade vs glove/guard 0 vs sleeve 0, scarf samples 0 violations 0 min 1000.000 mm
+Redirects 0
+Edge frames 0 adjusted 0 own 0 other 0 floor 0 body overlap 0 max intrusion 0.0000 min height 10.0000
+Enemy responses 81 high 29 low 52 heavy 9
+boss mask 7f
+cue mask f
+weapon contacts 62 counters 18
+end frames=6433 wins=1 GL=0

@@ -1,0 +1,4 @@
+interface:
+  display_name: "TrimUI Game QA"
+  short_description: "Compare handheld game builds and verify safe staging"
+  default_prompt: "Use $trimui-game-qa to test a new build against its baseline on a TrimUI and report what changed."

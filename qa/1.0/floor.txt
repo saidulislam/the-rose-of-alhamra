@@ -1,0 +1,7 @@
+PASS fatal contact during the vulnerable portion of recovery settles gradually
+PASS same swept crossing with jump, grounded trip, buffered rise, pause freeze, grace, corpse persistence, clean restart
+PASS enemy recovers when spared
+PASS enemy lunge trip, low attack and one victory
+PASS ignored recovery, enemy winds up and strikes, defeat
+PASS recovery avoids execution
+PASS all seven finishers reach full rest and have 21 slowed ticks

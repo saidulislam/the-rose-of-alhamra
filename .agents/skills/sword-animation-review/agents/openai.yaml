@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sword Animation Review"
+  short_description: "Review sword grip, blade contact and footwork in game replays"
+  default_prompt: "Use $sword-animation-review to compare the same sword exchange in two builds, checking grip, footwork and contact."

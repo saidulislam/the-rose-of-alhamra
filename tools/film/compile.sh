@@ -1,0 +1,2 @@
+libs="${ANGLE_DIR:-/Applications/Visual Studio Code.app/Contents/Frameworks/Electron Framework.framework/Versions/Current/Libraries}"
+clang -w -I. -I/opt/homebrew/include/SDL2 -I"${SDL_INCLUDE:-/opt/homebrew/include/SDL2}" -O2 -ffast-math -include movie/desktop.h movie/ground.c -L/opt/homebrew/lib -lSDL2 -L/opt/homebrew/opt/jpeg-turbo/lib -lturbojpeg -L"$libs" -lEGL -lGLESv2 -Wl,-rpath,"$libs" -o movie/ground

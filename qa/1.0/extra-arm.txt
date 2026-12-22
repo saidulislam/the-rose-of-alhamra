@@ -1,0 +1,19 @@
+PASS saved preferences and malformed file handling
+PASS complete rescue replay and return from visit preserve campaign
+PASS Tower rail and Layla clearance, 4991 cases
+Chapter 1: widths 475 520 475. PASS choice, reward, save, letter, archive
+Chapter 2: widths 412 425 369. PASS choice, reward, save, letter, archive
+Chapter 3: widths 395 540 408. PASS choice, reward, save, letter, archive
+Chapter 4: widths 406 483 484. PASS choice, reward, save, letter, archive
+Chapter 5: widths 569 351 394. PASS choice, reward, save, letter, archive
+Chapter 6: widths 466 401 412. PASS choice, reward, save, letter, archive
+Chapter 7: widths 577 516 498. PASS choice, reward, save, letter, archive
+PASS Assist early guard buffer
+Simulation 1 met 1
+Simulation 2 met 1
+Simulation 3 met 1
+Simulation 4 met 1
+Simulation 5 met 1
+Simulation 6 met 1
+Simulation 7 met 1
+SUCCESS

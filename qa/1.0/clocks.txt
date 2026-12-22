@@ -1,0 +1,8 @@
+25 Hz standard 17.800s 445 poses 1044 ticks 7 impacts, contacts 2 2 2 3 2 2 4
+30 Hz standard 17.600s 528 poses 1044 ticks 7 impacts, contacts 2 2 2 3 2 2 4
+40 Hz standard 17.525s 701 poses 1044 ticks 7 impacts, contacts 2 2 2 3 2 2 4
+50 Hz standard 17.480s 874 poses 1044 ticks 7 impacts, contacts 2 2 2 3 2 2 4
+60 Hz standard 17.400s 1044 poses 1044 ticks 7 impacts, contacts 2 2 2 3 2 2 4
+30 Hz half 34.800s 1044 poses 1044 ticks 7 impacts, contacts 2 2 2 3 2 2 4
+27 Hz half 34.926s 943 poses 1044 ticks 7 impacts, contacts 2 2 2 3 2 2 4
+30 Hz standard + stalls 17.980s 522 poses 1044 ticks 7 impacts, contacts 2 2 2 3 2 2 4

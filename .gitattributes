@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.zip binary
+*.pcm binary
+*.wav binary
+*.raw binary
+*.mp4 binary
+*.bmp binary
+*.jpg binary
+*.png binary
+*.npz binary
+*.txt -text
+game/rescue binary
+game/** -text
